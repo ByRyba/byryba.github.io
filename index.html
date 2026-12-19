@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cayden Rybicki | UNC–Chapel Hill</title>
+  <meta name="description" content="Cayden Rybicki's portfolio at UNC–Chapel Hill, exploring applied mathematics, biomechanics, nutrition, software, and historical research.">
+  <meta name="theme-color" content="#09251e">
+  <link rel="icon" href="assets/crest.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <div class="landscape" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <a href="#about" class="skip">Skip to content</a>
+
+  <div class="layout">
+    <header>
+      <div class="intro">
+        <h1>Cayden Rybicki<span>.</span></h1>
+        <p class="role">Undergraduate at UNC–Chapel Hill</p>
+        <p class="interests">Exploring applied mathematics, engineering, and human performance.</p>
+        <nav aria-label="Portfolio">
+          <a href="#about" aria-current="location">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+        </nav>
+      </div>
+      <div class="profiles">
+        <a href="https://www.linkedin.com/in/cayden-rybicki-64046a348/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3.4 1.6h17.2a1.8 1.8 0 0 1 1.8 1.8v17.2a1.8 1.8 0 0 1-1.8 1.8H3.4a1.8 1.8 0 0 1-1.8-1.8V3.4a1.8 1.8 0 0 1 1.8-1.8ZM5 9.5h3.1V19H5ZM4.8 6.4a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 1 0-3.5 0ZM10.2 9.5H13v1.3c.6-1 1.6-1.6 3-1.6 3 0 3.5 2 3.5 4.6V19h-3v-4.7c0-1.1 0-2.5-1.6-2.5s-1.8 1.2-1.8 2.5V19h-2.9Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/CaydenRybicki/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.2"/><circle cx="12" cy="12" r="4.45"/><circle cx="17.7" cy="6.4" r="1.22" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://x.com/CaydenRybicki" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2h3.36l-7.34 8.39L23.56 22H16.8l-5.29-6.91L5.47 22H2.1l7.84-8.96L1.66 2h6.93l4.78 6.32zM17.71 20h1.86L7.58 3.9h-2z"/></svg>
+        </a>
+        <span class="place">Chapel Hill, NC</span>
+      </div>
+    </header>
+    <main>
+      <section id="about" tabindex="-1">
+        <h2>About</h2>
+        <p>I'm Cayden, a first-year student at the <strong>University of North Carolina at Chapel Hill</strong>. I'm from western North Carolina, and a lot of my interest in science comes from my time in the gym. I'm especially curious about biomechanics, nutrition, and how the body adapts to training.</p>
+        <p>I really enjoy math and physics, especially when I can apply them to things I already care about. Right now, I'm exploring the physics of a volleyball serve and working on a nutrition and workout tracking app. I'd love to keep developing these interests through undergraduate research at UNC.</p>
+        <p>Outside of class, I spend a lot of my time lifting and playing volleyball. I also love chess, hiking in the mountains, and Pokémon.</p>
+      </section>
+
+      <section id="projects" tabindex="-1">
+        <h2>Projects</h2>
+        <!-- To add a project, copy one details block and update the image, text and tags. -->
+        <details class="project" id="volleyball">
+          <summary>
+            <img src="assets/flight.webp" width="600" height="400" alt="">
+            <span class="summary">
+              <span class="heading">Volleyball Flight Lab</span>
+              <span class="project-status">In progress</span>
+              <span class="blurb">A physics-based simulator exploring how launch angle and speed affect a volleyball serve.</span>
+              <span class="tags"><span>Physics</span><span>JavaScript</span></span>
+            </span>
+            <span class="expand" aria-hidden="true"></span>
+          </summary>
+          <div class="detail">
+            <p>Try clearing a 2.43 m net from the service line and landing within the opposite court. The ball starts 2.5 m above the floor.</p>
+            <div class="lab">
+              <canvas width="960" height="384" aria-label="Side view of a volleyball serve and its path over a court" role="img"></canvas>
+              <label for="angle">Launch angle <output id="degrees" for="angle">13°</output></label>
+              <input id="angle" type="range" min="-5" max="32" value="13">
+              <label for="speed">Launch speed <output id="velocity" for="speed">15 m/s</output></label>
+              <input id="speed" type="range" min="6" max="23" step=".5" value="15">
+              <div class="result"><span role="status" id="outcome"></span><button type="button" id="reset">Reset</button></div>
+            </div>
+            <p>The current model uses projectile motion and leaves out air resistance and spin. My next step is to compare its predictions with video of real serves.</p>
+          </div>
+        </details>
+        <details class="project" id="ryba-eats">
+          <summary>
+            <img src="assets/ryba-eats.webp" width="600" height="400" alt="">
+            <span class="summary">
+              <span class="heading">Ryba-Eats</span>
+              <span class="project-status">In progress</span>
+              <span class="blurb">A nutrition and workout tracking app built around the everyday needs of people who train.</span>
+              <span class="tags"><span>Nutrition</span><span>Fitness</span><span>Web development</span></span>
+            </span>
+            <span class="expand" aria-hidden="true"></span>
+          </summary>
+          <div class="detail">
+            <p>As someone who lifts regularly, I wanted an app that makes it easier to keep track of nutrition and training in one place. The current focus is food and nutrient logging, with workout tracking planned as the next major addition.</p>
+          </div>
+        </details>
+        <details class="project" id="jazz">
+          <summary>
+            <img src="assets/jazz.webp" width="600" height="400" alt="">
+            <span class="summary">
+              <span class="heading">Improvising Change</span>
+              <span class="blurb">A 2026 National History Day website exploring how jazz challenged racial barriers and reshaped American culture.</span>
+              <span class="tags"><span>Research</span><span>Web design</span></span>
+            </span>
+            <span class="expand" aria-hidden="true"></span>
+          </summary>
+          <div class="detail">
+            <p>For National History Day, I researched the role of jazz in challenging racial segregation, focusing on Chicago during and after the Great Migration. I explored integrated nightclubs, the experiences of Black musicians, and the social and political changes that followed.</p>
+            <p>I compared coverage in the <em>Chicago Defender</em> and the <em>Chicago Tribune</em> to understand how the same events were portrayed differently. My research also examined segregation in musicians’ unions and the 1953 merger of two Los Angeles locals.</p>
+          </div>
+        </details>
+        <details class="project" id="operation-wetback">
+          <summary>
+            <img src="assets/operation-wetback.webp" width="600" height="400" alt="">
+            <span class="summary">
+              <span class="heading">Operation Wetback (2025)</span>
+              <span class="blurb">A National History Day website on the 1954 U.S. deportation campaign. Placed second in North Carolina and advanced to Nationals.</span>
+              <span class="tags"><span>Research</span><span>Web design</span></span>
+            </span>
+            <span class="expand" aria-hidden="true"></span>
+          </summary>
+          <div class="detail">
+            <p>I researched the history of the 1954 immigration enforcement campaign known as “Operation Wetback” and built a website examining its broader historical context and impact. The project earned second place at the 2025 North Carolina National History Day contest and qualified for the national competition.</p>
+          </div>
+        </details>
+      </section>
+
+      <section id="experience" tabindex="-1">
+        <h2>Experience</h2>
+        <article><span class="date">2026 – Present</span><div><h3>UNC–Chapel Hill</h3><p>Undergraduate, Class of 2030. My first semester included calculus, chemistry, physics, and data literacy.</p></div></article>
+        <article><span class="date">Aug 2024 – Present</span><div><h3>Sheetz</h3><p>Work closely with a team to serve customers and keep a fast-paced store running smoothly.</p></div></article>
+        <article><span class="date">2025 – 2026</span><div><h3>National History Day</h3><p>Researched historical topics and designed competition websites. Earned a second-place finish at the state level and qualified for Nationals in 2025.</p></div></article>
+        <article><span class="date">Summer 2026</span><div><h3>Independent consignment sales</h3><p>Managed eBay listings, pricing, and consignment sales, generating roughly $3,000 in gross sales.</p></div></article>
+      </section>
+      <footer><span>© 2026 Cayden Rybicki</span><a href="#top">Back to top</a></footer>
+    </main>
+  </div>
+</body>
+</html>
