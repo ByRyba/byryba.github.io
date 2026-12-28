@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="forest" x2="1" y2="1">
+      <stop stop-color="#4b5426"/><stop offset="1" stop-color="#0b2b20"/>
+    </linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="44" height="44">
+      <path d="M0 44V0H44" fill="none" stroke="#f4e6a9" stroke-opacity=".48" stroke-width="2"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+  </defs>
+  <path fill="url(#forest)" d="M0 0h600v400H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v400H0z"/>
+  <g transform="translate(74 33) rotate(-6 112 167)">
+    <rect width="224" height="334" rx="32" fill="#091c18" stroke="#f0d99c" stroke-width="4"/>
+    <rect x="17" y="18" width="190" height="298" rx="20" fill="#f6ecc7"/>
+    <rect x="81" y="12" width="62" height="18" rx="9" fill="#091c18"/>
+    <g transform="translate(112 125) rotate(-90)" fill="none" stroke-width="22">
+      <circle r="58" stroke="#b2bd8e"/>
+      <circle r="58" stroke="#19503c" stroke-dasharray="205 400"/>
+      <circle r="58" stroke="#d59c46" stroke-dasharray="76 400" stroke-dashoffset="-212"/>
+    </g>
+    <path d="m91 125 14 14 28-33" fill="none" stroke="#19503c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M48 226h126M48 251h98M48 276h114" stroke="#477052" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(452 207) rotate(28)" fill="#f0d99c">
+    <rect x="-84" y="-15" width="168" height="30"/>
+    <rect x="-92" y="-77" width="42" height="154" rx="8"/>
+    <rect x="-129" y="-52" width="30" height="104" rx="7"/>
+    <rect x="50" y="-77" width="42" height="154" rx="8"/>
+    <rect x="99" y="-52" width="30" height="104" rx="7"/>
+  </g>
+  <path d="M0 0h600v400H0z" filter="url(#grain)" opacity=".34" style="mix-blend-mode:overlay"/>
+</svg>
